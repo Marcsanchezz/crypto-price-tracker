@@ -1,3 +1,6 @@
+### 2️⃣ Proyecto 2: `crypto-price-tracker`
+
+
 # 📈 Crypto & Market Price Tracker
 
 Un rastreador de precios de mercado en tiempo real construido en Python. Consume la API pública de CoinGecko para obtener valores en tiempo real, variaciones porcentuales en las últimas 24 horas y tasas de cambio en múltiplos de divisas (EUR/USD).
@@ -8,9 +11,14 @@ Un rastreador de precios de mercado en tiempo real construido en Python. Consume
 - **Interfaz CLI Limpia:** Salida formateada con indicadores visuales de tendencia (subidas/bajadas).
 - **Seguro y Aislado:** No requiere claves de API privadas ni expone información del entorno local.
 
-## 🛠️ Requisitos e Instalación
+## 🎛️ Parámetros y Personalización
+El script permite adaptar la consulta modificando las siguientes variables en `main.py`:
+- `monedas`: Lista de criptoactivos a rastrear (ej. `['bitcoin', 'ethereum', 'solana', 'cardano']`).
+- `vs_currencies`: Divisas de conversión (ej. `'eur,usd'` o `'gbp,jpy'`).
+- `timeout`: Tiempo límite en segundos para la respuesta HTTP de la API (por defecto `10`).
 
-1. Clonar el repositorio:
+## 💻 Uso e Instalación
+
+1. Instalar dependencias:
    ```bash
-   git clone [https://github.com/Marcsanchezz/crypto-price-tracker.git](https://github.com/Marcsanchezz/crypto-price-tracker.git)
-   cd crypto-price-tracker
+   python -m pip install requests
